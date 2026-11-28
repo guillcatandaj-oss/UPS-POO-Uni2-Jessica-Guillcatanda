@@ -10,11 +10,15 @@ import modelo.SerieDeTV;
 import modelo.Temporada;
 import modelo.TikTokVideo;
 import vista.ConsolaVista; 
+import persistencia.GestorArchivos; 
 
 public class ContenidoController {
 	 private ConsolaVista vista;
+	 private GestorArchivos gestorArchivos;
+	 
 	 public ContenidoController() {
 		 vista = new ConsolaVista();
+		 gestorArchivos = new GestorArchivos();
 	 }
 	 
 	 public void iniciarSistema() {
@@ -33,10 +37,13 @@ public class ContenidoController {
 	        
 	        // Mostrar los detalles de cada contenido audiovisual
 	        for (ContenidoAudiovisual contenido : contenidos) 
-	            contenido.mostrarDetalles();{
+	            contenido.mostrarDetalles(); {
 	            	
 	            }
 		 vista.mostrarMensaje("Sistema iniciado exitosamente!");
+		 gestorArchivos.guardardatos();
+		 gestorArchivos.cargarDatos();
+		 
 	 }
 
 }
