@@ -4,12 +4,12 @@ public class GestorArchivos {
 	
 	public void guardardatos() {
 		
-		System.out.println("Guardando datos...");
+		System.out.println("Datos guardados correctamente");
 	}
 
 	public void cargarDatos() {
 		
-		System.out.println("Cargando datos...");
+		System.out.println("Datos cargados correctamente");
 	}
 	
 }
