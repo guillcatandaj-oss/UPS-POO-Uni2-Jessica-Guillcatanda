@@ -1,7 +1,9 @@
 package persistencia;
 
+import java.io.BufferedReader;
 import java.io.BufferedWriter;
 import java.io.FileWriter;
+import java.io.FileReader;
 import java.io.IOException;
 
 public class GestorArchivos {
@@ -33,6 +35,29 @@ public class GestorArchivos {
 		
 		}
 	}
+	
+	public void cargarDatos() {
+		
+		try {
+			BufferedReader reader =
+					new BufferedReader(
+							new FileReader("contenidos.csv"));
+					String linea;
+			while ((linea = reader.readLine()) !=null) {
+				System.out.println(linea);
+			}
+			
+			reader.close();
+			
+		
+		} catch (IOException e) {
+			
+
+		System.out.println("Error al cargar archivo");
+		
+		}
+	}
 }
+	
 	
 	
