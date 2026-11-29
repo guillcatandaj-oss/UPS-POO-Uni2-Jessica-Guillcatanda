@@ -11,10 +11,10 @@ public class InvestigadorTest {
     public void crearInvestigador() {
 
         Investigador investigador =
-                new Investigador("Alex Gibney");
+                new Investigador("Alex Gibney") ;
 
         assertEquals(
                 "Alex Gibney",
-                investigador.getNombre());
+                investigador.getNombre()) ;
     }
 }
